@@ -192,6 +192,15 @@ export const projects: Project[] = [
 
 export const publications: Publication[] = [
   {
+    authors: "Pan, A., Zhai, T., Lee, J., Zheng, C., Kim, D., & Shen, L.",
+    title:
+      "Integrating Multisource Target Evidence with Machine-Learning Potency Prediction for Alzheimer\u2019s Disease Drug Discovery",
+    journal: "AMIA 2027 Amplify: Informatics Summit",
+    year: 2026,
+    status: "accepted",
+    link: "https://www.biorxiv.org/content/10.64898/2026.10.14.759026v1",
+  },
+  {
     authors:
       "Yang, S.*, Pan, A.*, Shin, H.*, Chen, H.*, Zhang, Z., Shad, A., Huang, W., Liu, Y., Liu, W., Luo, H., Xu, C., Chen, J., Xu, M., Luo, W., Yu, H., & Shen, L.",
     title:
@@ -201,15 +210,6 @@ export const publications: Publication[] = [
     status: "accepted",
     contributionNote: "* Equal contribution (co-first authors).",
     link: "https://www.biorxiv.org/content/10.64898/2026.10.12.758682v1",
-  },
-  {
-    authors: "Pan, A., Zhai, T., Lee, J., Zheng, C., Kim, D., & Shen, L.",
-    title:
-      "Integrating Multisource Target Evidence with Machine-Learning Potency Prediction for Alzheimer\u2019s Disease Drug Discovery",
-    journal: "AMIA 2027 Amplify Informatics Summit (regular paper)",
-    year: 2026,
-    status: "submitted",
-    link: "https://www.biorxiv.org/content/10.64898/2026.10.14.759026v1",
   },
   {
     authors: "Qiu, Z., Pan, A., & Qi, L.",
