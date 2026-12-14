@@ -18,7 +18,9 @@ export default function Hero() {
   return (
     <section className={styles.hero} id="home">
       <div className={styles.content}>
-        <img src="/avatar.jpeg" alt="Anyu Pan" className={styles.avatar} />
+        <div className={styles.avatar}>
+          <img src="/avatar.jpeg" alt={name} />
+        </div>
         <h1 className={styles.name}>{name}</h1>
         <p className={styles.tagline}>{tagline}</p>
         <p className={styles.subtitle}>{subtitle}</p>

@@ -15,9 +15,18 @@
   width: 120px;
   height: 120px;
   border-radius: 50%;
-  object-fit: cover;
+  overflow: hidden;
   margin: 0 auto 1.5rem;
   border: 3px solid var(--color-border);
+}
+
+.avatar img {
+  width: 120%;
+  max-width: none;
+  height: 100%;
+  margin-left: -19%;
+  object-fit: cover;
+  object-position: center 82%;
 }
 
 .name {
