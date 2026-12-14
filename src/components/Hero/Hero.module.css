@@ -1,36 +1,36 @@
 .hero {
-  min-height: 80vh;
   display: flex;
   align-items: center;
-  justify-content: center;
-  text-align: center;
+  gap: 3.75rem;
+  max-width: calc(var(--max-width) + 3rem);
+  margin: 0 auto;
   padding: calc(var(--nav-height) + 4rem) 1.5rem 4rem;
 }
 
-.content {
-  max-width: 600px;
-}
-
 .avatar {
-  width: 120px;
-  height: 120px;
-  border-radius: 50%;
+  width: min(200px, 100%);
+  aspect-ratio: 1;
+  flex-shrink: 0;
   overflow: hidden;
-  margin: 0 auto 1.5rem;
-  border: 3px solid var(--color-border);
 }
 
 .avatar img {
-  width: 120%;
+  /* Keep the face centered and the shoulders in the square crop. */
+  width: 110%;
   max-width: none;
   height: 100%;
-  margin-left: -19%;
+  margin-left: -10%;
   object-fit: cover;
-  object-position: center 82%;
+  object-position: center bottom;
+}
+
+.content {
+  min-width: 0;
 }
 
 .name {
   font-size: 2.4rem;
+  line-height: 1.2;
   font-weight: 700;
   color: var(--color-heading);
   letter-spacing: -0.02em;
@@ -46,13 +46,12 @@
 .subtitle {
   font-size: 0.95rem;
   color: var(--color-text-muted);
-  margin-bottom: 1.75rem;
+  margin-bottom: 1.25rem;
 }
 
 .links {
   display: flex;
   gap: 0.75rem;
-  justify-content: center;
   flex-wrap: wrap;
 }
 
@@ -67,10 +66,41 @@
   font-size: 0.85rem;
   font-weight: 500;
   text-decoration: none;
-  transition: all 0.2s;
+  transition: border-color 0.2s, color 0.2s;
 }
 
 .pill:hover {
   border-color: var(--color-accent);
   color: var(--color-accent);
+}
+
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.5rem;
+    padding-block: calc(var(--nav-height) + 2rem) 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .links {
+    gap: 0.5rem;
+  }
+
+  .pill {
+    gap: 0.25rem;
+    padding-inline: 0.5rem;
+  }
+}
+
+@media (max-width: 374px) {
+  .links {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .pill {
+    justify-content: center;
+  }
 }
